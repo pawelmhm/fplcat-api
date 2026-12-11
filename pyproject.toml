@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fplcat"
+version = "0.1.0"
+description = "Python client for the FPL Cat API: Fantasy Premier League predicted points, projections and injury data"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "FPL Cat", email = "hello@fplcat.com" }]
+keywords = ["fpl", "fantasy premier league", "fpl api", "predicted points", "expected points", "football", "projections"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Games/Entertainment",
+]
+
+[project.urls]
+Homepage = "https://fplcat.com/developers"
+Documentation = "https://fplcat.com/developers/api.md"
+Source = "https://github.com/fplcat/fplcat-api"
+
+[tool.setuptools]
+packages = ["fplcat"]
