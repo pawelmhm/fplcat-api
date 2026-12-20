@@ -21,7 +21,7 @@ classifiers = [
 [project.urls]
 Homepage = "https://fplcat.com/developers"
 Documentation = "https://fplcat.com/developers/api.md"
-Source = "https://github.com/fplcat/fplcat-api"
+Source = "https://github.com/pawelmhm/fplcat-api"
 
 [tool.setuptools]
 packages = ["fplcat"]

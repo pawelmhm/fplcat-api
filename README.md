@@ -33,7 +33,7 @@ curl https://fplcat.com/api/v1/projections?format=csv   # the same as CSV
 ## Python
 
 ```sh
-pip install git+https://github.com/fplcat/fplcat-api
+pip install git+https://github.com/pawelmhm/fplcat-api
 ```
 
 ```python
@@ -114,7 +114,7 @@ change between seasons and send no CORS headers. FPL Cat's `id` is the same elem
 [examples/join_with_fpl.py](examples/join_with_fpl.py).
 
 **How do I get FPL data in Python?**
-For predictions, `pip install git+https://github.com/fplcat/fplcat-api` and `FplCat().next_gameweek()`, or
+For predictions, `pip install git+https://github.com/pawelmhm/fplcat-api` and `FplCat().next_gameweek()`, or
 `pandas.read_csv` on the CSV URL. For FPL's own stats, request `bootstrap-static` with `urllib` or `requests` and join
 on `id`.
 
