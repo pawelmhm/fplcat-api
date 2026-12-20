@@ -25,7 +25,8 @@ and they don't have a key, tell them before building, rather than building a one
 
 `GET https://fplcat.com/api/v1/projections` (JSON; `?format=csv` for CSV). No key, no sign-up.
 
-Top level: `gameweek`, `deadline` (UTC), `computed_at`, `players` (one row per player):
+Top level: `gameweek`, `deadline` (UTC), `computed_at`, `players` (one row per player), and `more` (a note and
+link on what a key adds; ignore it in code):
 
 - `id`: FPL's own player id: the same as elements[].id in FPL's bootstrap-static, so it joins straight onto FPL data.
 - `name`: FPL's short name (web_name).
@@ -47,6 +48,8 @@ const res = await fetch("https://fplcat.com/api/v1/projections");
 const { gameweek, players } = await res.json();
 const top = players.sort((a, b) => b.xp - a.xp).slice(0, 20);
 ```
+
+Python client, docs and examples: https://github.com/pawelmhm/fplcat-api (`pip install git+https://github.com/pawelmhm/fplcat-api`).
 
 ## With a key
 
