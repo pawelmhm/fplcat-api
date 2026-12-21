@@ -24,16 +24,16 @@ curl https://fplcat.com/api/v1/projections?format=csv   # the same as CSV
 }
 ```
 
-- **Full reference** (every endpoint and field, errors, freshness, terms): [docs/api.md](docs/api.md), also at
+- **Full reference** (every endpoint and field, errors, freshness, terms): [docs/api.md](https://github.com/pawelmhm/fplcat-api/blob/main/docs/api.md), also at
   https://fplcat.com/developers/api.md
-- **OpenAPI 3.1 spec** (keyed endpoints): [docs/openapi.json](docs/openapi.json)
-- **MCP server** for ChatGPT, Claude, Cursor, VS Code: [docs/mcp.md](docs/mcp.md)
+- **OpenAPI 3.1 spec** (keyed endpoints): [docs/openapi.json](https://github.com/pawelmhm/fplcat-api/blob/main/docs/openapi.json)
+- **MCP server** for ChatGPT, Claude, Cursor, VS Code: [docs/mcp.md](https://github.com/pawelmhm/fplcat-api/blob/main/docs/mcp.md)
 - **Developer pages:** https://fplcat.com/developers
 
 ## Python
 
 ```sh
-pip install git+https://github.com/pawelmhm/fplcat-api
+pip install fplcat
 ```
 
 ```python
@@ -70,11 +70,11 @@ Works from the browser (CORS is open) and Node 18+.
 
 | File | What it does |
 |---|---|
-| [examples/top_picks.py](examples/top_picks.py) | Top 10 projected players per position next gameweek |
-| [examples/captain_shortlist_pandas.py](examples/captain_shortlist_pandas.py) | Captain shortlist, haul chances and value per £m with pandas |
-| [examples/join_with_fpl.py](examples/join_with_fpl.py) | Joins FPL Cat projections onto the official FPL API and compares them with FPL's `ep_next` |
-| [examples/keyed_server.py](examples/keyed_server.py) | 6-gameweek totals and the injury list (needs a key) |
-| [examples/fetch.js](examples/fetch.js) | Top 20 in JavaScript |
+| [examples/top_picks.py](https://github.com/pawelmhm/fplcat-api/blob/main/examples/top_picks.py) | Top 10 projected players per position next gameweek |
+| [examples/captain_shortlist_pandas.py](https://github.com/pawelmhm/fplcat-api/blob/main/examples/captain_shortlist_pandas.py) | Captain shortlist, haul chances and value per £m with pandas |
+| [examples/join_with_fpl.py](https://github.com/pawelmhm/fplcat-api/blob/main/examples/join_with_fpl.py) | Joins FPL Cat projections onto the official FPL API and compares them with FPL's `ep_next` |
+| [examples/keyed_server.py](https://github.com/pawelmhm/fplcat-api/blob/main/examples/keyed_server.py) | 6-gameweek totals and the injury list (needs a key) |
+| [examples/fetch.js](https://github.com/pawelmhm/fplcat-api/blob/main/examples/fetch.js) | Top 20 in JavaScript |
 
 ## Free vs keyed
 
@@ -111,10 +111,10 @@ Not a documented one. The game's site uses public JSON endpoints that the commun
 `https://fantasy.premierleague.com/api/bootstrap-static/` (players, teams, gameweeks), `element-summary/{id}/`
 (a player's fixtures and history), `fixtures/`, `event/{gw}/live/` and `entry/{team_id}/` (a manager's team). They
 change between seasons and send no CORS headers. FPL Cat's `id` is the same element id, so you can use both:
-[examples/join_with_fpl.py](examples/join_with_fpl.py).
+[examples/join_with_fpl.py](https://github.com/pawelmhm/fplcat-api/blob/main/examples/join_with_fpl.py).
 
 **How do I get FPL data in Python?**
-For predictions, `pip install git+https://github.com/pawelmhm/fplcat-api` and `FplCat().next_gameweek()`, or
+For predictions, `pip install fplcat` and `FplCat().next_gameweek()`, or
 `pandas.read_csv` on the CSV URL. For FPL's own stats, request `bootstrap-static` with `urllib` or `requests` and join
 on `id`.
 
@@ -124,7 +124,7 @@ player and gameweek for 6 gameweeks.
 
 **Is there an FPL MCP server?**
 Yes: `https://fplcat.com/mcp`, free, no login, listed in the official MCP Registry as `com.fplcat/fpl-cat`. Setup for
-ChatGPT, Claude, Claude Code, Cursor and VS Code: [docs/mcp.md](docs/mcp.md).
+ChatGPT, Claude, Claude Code, Cursor and VS Code: [docs/mcp.md](https://github.com/pawelmhm/fplcat-api/blob/main/docs/mcp.md).
 
 **How often does it update?**
 The model runs daily at 04:45 UTC and again when FPL posts team news (about every 30 minutes, every 5 minutes in the
@@ -135,7 +135,7 @@ most.
 
 Personal use, research and benchmarking are welcome. Wherever the public can see the numbers (a website, an app, a
 post), credit them as **"Projections: FPL Cat model"** with a normal, visible link to https://fplcat.com. Don't resell
-the raw data or share a key. Full rules: [docs/api.md](docs/api.md#rules-terms-of-use) and https://fplcat.com/terms.
+the raw data or share a key. Full rules: [docs/api.md](https://github.com/pawelmhm/fplcat-api/blob/main/docs/api.md#rules-terms-of-use) and https://fplcat.com/terms.
 
 The code in this repository is MIT licensed. FPL Cat is an independent fan project, not affiliated with the Premier
 League; player names, prices and statuses are FPL's data. Questions and requests: hello@fplcat.com.
